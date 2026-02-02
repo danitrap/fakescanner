@@ -88,3 +88,7 @@ Pipeline:
   - Reduce `DPI` and/or `JPEG_QUALITY` in `fakescanner.sh`.
 - Output too aggressive/light artifacts too strong
   - Tweak `NOISE`, `BLUR`, `LIGHT_*`, and `VIGNETTE_ANGLE` in `fakescanner.sh`.
+
+## License
+
+Apache-2.0. See `LICENSE`.
